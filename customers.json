@@ -1,0 +1,58 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "nume": "Ionescu",
+      "prenume": "Andrei",
+      "email": "andrei@gmail.com",
+      "varsta": 22,
+      "oras": "Bucuresti",
+      "totalComenzi": 15
+    },
+    {
+      "id": 2,
+      "nume": "Popescu",
+      "prenume": "Maria",
+      "email": "maria@gmail.com",
+      "varsta": 25,
+      "oras": "Cluj",
+      "totalComenzi": 8
+    },
+    {
+      "id": 3,
+      "nume": "Georgescu",
+      "prenume": "Elena",
+      "email": "elena@gmail.com",
+      "varsta": 19,
+      "oras": "Bucuresti",
+      "totalComenzi": 12
+    },
+    {
+      "id": 4,
+      "nume": "Dumitrescu",
+      "prenume": "Alex",
+      "email": "alex@gmail.com",
+      "varsta": 31,
+      "oras": "Brasov",
+      "totalComenzi": 20
+    },
+    {
+      "id": 5,
+      "nume": "Marin",
+      "prenume": "Ioana",
+      "email": "ioana@gmail.com",
+      "varsta": 17,
+      "oras": "Iasi",
+      "totalComenzi": 3
+    },
+    {
+      "id": 6,
+      "nume": "Stan",
+      "prenume": "Mihai",
+      "email": "mihai@gmail.com",
+      "varsta": 28,
+      "oras": "Bucuresti",
+      "totalComenzi": 10
+    }
+  ]
+}
